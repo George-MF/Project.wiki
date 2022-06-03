@@ -24,6 +24,8 @@ Date of Submission: 6/6/2022<br>
 
 # Contents
 
+[Introduction](#introduction)
+
 # Introduction
 
 # System analysis
