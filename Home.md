@@ -1,5 +1,5 @@
 <p align=center>
-<font size="50">Canterbury Christ Church University<br><br><font/>
+Canterbury Christ Church University<br><br>
 Computing, Digital Forensics and Cybersecurity<br><br>
 BSc Computer Science<br><br>
 2021-22<br><br>
